@@ -1,5 +1,5 @@
 {
-  "timeZone": "America/Toronto",
+  "timeZone": "Asia/Seoul",
   "dependencies": {},
   "exceptionLogging": "STACKDRIVER",
   "runtimeVersion": "V8",
